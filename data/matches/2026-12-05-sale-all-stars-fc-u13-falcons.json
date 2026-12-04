@@ -8,12 +8,12 @@
     "secondHalfStartedAt": null,
     "fixture": {
         "date": "2026-12-05",
-        "kickoff": "09:00",
+        "kickoff": "11:00",
         "meetTime": "",
         "competition": "League",
         "venue": "Stockport County FC Training Centre 9v9",
         "address": "",
-        "pitchType": "TBC",
+        "pitchType": "Grass",
         "halvesMinutes": 30
     },
     "teams": {
@@ -22,11 +22,11 @@
             "shortName": "Sale All Stars FC U13 Falcons"
         },
         "away": {
-            "name": "Sale United U13 Titans",
-            "shortName": "Sale United U13 Titans"
+            "name": "Sale United Titans U13",
+            "shortName": "Sale United Titans U13"
         }
     },
     "events": [],
     "playerOfTheMatch": "",
-    "lastUpdated": "2026-11-06T22:48:55.463Z"
+    "lastUpdated": "2026-12-04T23:37:25+00:00"
 }
