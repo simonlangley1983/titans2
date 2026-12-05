@@ -3,7 +3,7 @@
     "status": "live",
     "statusLabel": "Live - 2nd half",
     "period": "second-half",
-    "minute": 31,
+    "minute": 52,
     "firstHalfStartedAt": "2026-12-05T11:00:30+00:00",
     "secondHalfStartedAt": "2026-12-05T11:34:02+00:00",
     "fixture": {
@@ -66,8 +66,18 @@
             "team": "away",
             "scorer": "Thomas B",
             "assist": ""
+        },
+        {
+            "id": "goal-1796471743-4",
+            "type": "goal",
+            "goalType": "normal",
+            "minute": 52,
+            "period": "second-half",
+            "team": "away",
+            "scorer": "Thomas H",
+            "assist": "Racim"
         }
     ],
     "playerOfTheMatch": "",
-    "lastUpdated": "2026-12-05T11:34:02+00:00"
+    "lastUpdated": "2026-12-05T11:55:43+00:00"
 }
