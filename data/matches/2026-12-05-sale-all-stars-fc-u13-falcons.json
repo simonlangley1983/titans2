@@ -36,18 +36,8 @@
             "team": "home",
             "scorer": "Opponent",
             "assist": ""
-        },
-        {
-            "id": "goal-1796469245-1",
-            "type": "goal",
-            "goalType": "normal",
-            "minute": 14,
-            "period": "first-half",
-            "team": "home",
-            "scorer": "Opponent",
-            "assist": ""
         }
     ],
     "playerOfTheMatch": "",
-    "lastUpdated": "2026-12-05T11:14:05+00:00"
+    "lastUpdated": "2026-12-05T11:14:25+00:00"
 }
