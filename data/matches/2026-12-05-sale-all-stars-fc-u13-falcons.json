@@ -1,9 +1,9 @@
 {
     "matchId": "2026-12-05-sale-all-stars-fc-u13-falcons",
-    "status": "live",
-    "statusLabel": "Live - 2nd half",
-    "period": "second-half",
-    "minute": 52,
+    "status": "full-time",
+    "statusLabel": "Full time",
+    "period": "full-time",
+    "minute": 60,
     "firstHalfStartedAt": "2026-12-05T11:00:30+00:00",
     "secondHalfStartedAt": "2026-12-05T11:34:02+00:00",
     "fixture": {
@@ -79,5 +79,5 @@
         }
     ],
     "playerOfTheMatch": "",
-    "lastUpdated": "2026-12-05T11:55:43+00:00"
+    "lastUpdated": "2026-12-05T12:03:56+00:00"
 }
