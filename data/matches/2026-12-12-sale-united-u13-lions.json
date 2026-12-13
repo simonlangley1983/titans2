@@ -1,9 +1,9 @@
 {
   "matchId": "2026-12-12-sale-united-u13-lions",
-  "status": "scheduled",
-  "statusLabel": "Not started",
-  "period": "pre-match",
-  "minute": null,
+  "status": "full-time",
+  "statusLabel": "Full time",
+  "period": "full-time",
+  "minute": 60,
   "firstHalfStartedAt": null,
   "secondHalfStartedAt": null,
   "fixture": {
@@ -13,7 +13,7 @@
     "competition": "League",
     "venue": "Crossford Bridge Pitch 1",
     "address": "",
-    "pitchType": "TBC",
+    "pitchType": "Astro",
     "halvesMinutes": 30
   },
   "teams": {
@@ -26,7 +26,85 @@
       "shortName": "Sale United U13 Titans"
     }
   },
-  "events": [],
-  "playerOfTheMatch": "",
-  "lastUpdated": "2026-09-02T21:18:10.919Z"
+  "events": [
+    {
+      "id": "goal-1797073800-0",
+      "type": "goal",
+      "goalType": "normal",
+      "minute": 10,
+      "period": "first-half",
+      "team": "away",
+      "scorer": "Thomas B",
+      "assist": "",
+      "recordedAt": "2026-12-12T11:10:00+00:00"
+    },
+    {
+      "id": "goal-1797074100-1",
+      "type": "goal",
+      "goalType": "normal",
+      "minute": 15,
+      "period": "first-half",
+      "team": "away",
+      "scorer": "Jay",
+      "assist": "Thomas H",
+      "recordedAt": "2026-12-12T11:15:00+00:00"
+    },
+    {
+      "id": "goal-1797074400-2",
+      "type": "goal",
+      "goalType": "normal",
+      "minute": 20,
+      "period": "first-half",
+      "team": "away",
+      "scorer": "Ife",
+      "assist": "Thomas B",
+      "recordedAt": "2026-12-12T11:20:00+00:00"
+    },
+    {
+      "id": "goal-1797074460-3",
+      "type": "goal",
+      "goalType": "normal",
+      "minute": 21,
+      "period": "first-half",
+      "team": "away",
+      "scorer": "Jay",
+      "assist": "Racim",
+      "recordedAt": "2026-12-12T11:21:00+00:00"
+    },
+    {
+      "id": "goal-1797075600-4",
+      "type": "goal",
+      "goalType": "normal",
+      "minute": 40,
+      "period": "second-half",
+      "team": "away",
+      "scorer": "Thomas B",
+      "assist": "",
+      "recordedAt": "2026-12-12T11:40:00+00:00"
+    },
+    {
+      "id": "goal-1797076260-5",
+      "type": "goal",
+      "goalType": "normal",
+      "minute": 51,
+      "period": "second-half",
+      "team": "home",
+      "scorer": "Opponent",
+      "assist": "",
+      "recordedAt": "2026-12-12T11:51:00+00:00"
+    },
+    {
+      "id": "goal-1797076440-6",
+      "type": "goal",
+      "goalType": "normal",
+      "minute": 54,
+      "period": "second-half",
+      "team": "away",
+      "scorer": "Jay",
+      "assist": "Oli",
+      "recordedAt": "2026-12-12T11:54:00+00:00"
+    }
+  ],
+  "playerOfTheMatch": "Ife",
+  "lastUpdated": "2026-12-13T17:12:55Z"
 }
