@@ -11,15 +11,15 @@
         "kickoff": "11:00",
         "meetTime": "",
         "competition": "League",
-        "venue": "Crossford Bridge Pitch 1",
+        "venue": "Crossford Bridge - grass",
         "address": "",
         "pitchType": "TBC",
         "halvesMinutes": 30
     },
     "teams": {
         "home": {
-            "name": "Sale United U13 Titans",
-            "shortName": "Sale United U13 Titans"
+            "name": "Sale United Titans U13",
+            "shortName": "Sale United Titans U13"
         },
         "away": {
             "name": "Fletcher Moss Rangers U13 Yellows",
@@ -28,5 +28,5 @@
     },
     "events": [],
     "playerOfTheMatch": "",
-    "lastUpdated": "2026-11-06T22:48:55.463Z"
+    "lastUpdated": "2026-12-18T19:55:25+00:00"
 }
