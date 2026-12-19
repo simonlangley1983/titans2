@@ -1,9 +1,9 @@
 {
     "matchId": "2026-12-19-fletcher-moss-rangers-u13-yellows",
-    "status": "live",
-    "statusLabel": "Live - 2nd half",
-    "period": "second-half",
-    "minute": 31,
+    "status": "full-time",
+    "statusLabel": "Full time",
+    "period": "full-time",
+    "minute": 60,
     "firstHalfStartedAt": "2026-12-19T11:05:59+00:00",
     "secondHalfStartedAt": "2026-12-19T11:37:14+00:00",
     "fixture": {
@@ -89,5 +89,5 @@
         }
     ],
     "playerOfTheMatch": "",
-    "lastUpdated": "2026-12-19T11:37:48+00:00"
+    "lastUpdated": "2026-12-19T12:07:46+00:00"
 }
