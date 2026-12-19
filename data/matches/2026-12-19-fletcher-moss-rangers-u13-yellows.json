@@ -76,8 +76,18 @@
             "team": "home",
             "scorer": "Jay",
             "assist": "George"
+        },
+        {
+            "id": "goal-1797680268-5",
+            "type": "goal",
+            "goalType": "normal",
+            "minute": 31,
+            "period": "second-half",
+            "team": "home",
+            "scorer": "Oli",
+            "assist": ""
         }
     ],
     "playerOfTheMatch": "",
-    "lastUpdated": "2026-12-19T11:37:14+00:00"
+    "lastUpdated": "2026-12-19T11:37:48+00:00"
 }
