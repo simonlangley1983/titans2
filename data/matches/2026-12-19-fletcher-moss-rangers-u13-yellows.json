@@ -26,7 +26,18 @@
             "shortName": "Fletcher Moss Rangers U13 Yellows"
         }
     },
-    "events": [],
+    "events": [
+        {
+            "id": "goal-1797678396-0",
+            "type": "goal",
+            "goalType": "normal",
+            "minute": 1,
+            "period": "first-half",
+            "team": "home",
+            "scorer": "Jay",
+            "assist": "Thomas B"
+        }
+    ],
     "playerOfTheMatch": "",
-    "lastUpdated": "2026-12-19T11:05:59+00:00"
+    "lastUpdated": "2026-12-19T11:06:36+00:00"
 }
